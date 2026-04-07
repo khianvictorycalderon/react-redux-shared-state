@@ -15,7 +15,7 @@ const UserOutput = () => {
         </div>
         <div className="p-4 bg-gray-100 rounded">
           <span className="font-medium mr-2">Age:</span>
-          <span className="text-gray-700">{user.age || "---"}</span>
+          <span className="text-gray-700">{user.age ? `${user.age} years old` : "---"}</span>
         </div>
         <div className="p-4 bg-gray-100 rounded">
           <span className="font-medium mr-2">Address:</span>
