@@ -1,9 +1,7 @@
-import React from 'react'
-
 const UserInput = () => {
   return (
-    <div>
-      
+    <div className="flex-[50%] w-full flex justify-center">
+      User Input
     </div>
   )
 }
